@@ -1,10 +1,6 @@
-Disseny Joc
+# Disseny Joc
 
-=====
-
-
-
-Elements clau
+## Elements clau
 
 -----
 
@@ -16,7 +12,7 @@ Elements clau
 
 
 
-Mapa/Terreny
+## Mapa/Terreny
 
 -----
 
@@ -38,7 +34,7 @@ Mapa/Terreny
 
 
 
-Gameplay
+## Gameplay
 
 -----
 
