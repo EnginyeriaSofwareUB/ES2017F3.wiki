@@ -2,21 +2,17 @@
 
 - El disseny serà en 2.5D, tindrem un tall de món 3D però jugarem tot en un món 2D.
 
-- La temàtica del joc serà "medieval" entre moltes cometes ja que un porc a dues potes que té un casc se'l pot considerar medieval també
+- La temàtica del joc serà "medieval" sense condicionar això a la condicionar això als elements nous que no siguin de l'època.
 
-   - A més les armes poden ser literalment el que es vulgui, tant un làser com la llança sagrada són armes vàlides en aquest món.
+ - A més les armes poden ser literalment el que es vulgui, tant un làser com la llança sagrada són armes vàlides en aquest món.
 
 -----
 
 ## Mapa/Terreny
 
-- Vóxels per a tot el mapa
+- Estètica LowPoly
 
-   - Aquests han de ser més petits que el personatge, així es té l'efecte vóxel però amb granularitat (proposem 1/3, 1/4 del personatge)
-
-- El mapa té clima que afecta al jugador/projectils
-
-   - Per exemple vent que afecti al projectil i el desvïi (fàcil tècnicament), pluja que faci que el jugador rellisqui (no tant fàcil)
+    - (IDEA PER A MÉS ENDAVANT) El mapa té clima que afecta al jugador/projectils: Per exemple vent que afecti al projectil i el desvïi (fàcil tècnicament), pluja que faci que el jugador rellisqui (no tant fàcil)
 
 - Tindrà entorn interactiu
 
@@ -32,6 +28,8 @@
 
 - Joc per torns alternant entre un equip i l'altre de la mateixa forma que en el Worms
 
+- Els torns estan limitats en temps (20s) i un sol atac
+
    - Generem un ordre aleatori de l'equip A i el B i llavors anem passant del A al B i viceversa seguint l'anterior ordre
 
 - Hi haurà mecànica de recursos per a limitar les armes que pots utilitzar
@@ -40,9 +38,9 @@
 
        - Ex: Passar per sobre la tomba d'un jugador mort, disparant un ocell, encertant en disparar a un enemic, etc.
 
-   - Les armes tenen un cost d'ús, proporcional a lo OP que poden ser, una bomba nuclear no pot tenir el mateix cost que una ametralladora
+   - Les armes tenen un cost d'ús, proporcional a la potència/resultats: una bomba nuclear no pot tenir el mateix cost que una ametralladora
 
-- Hi ha hagut la proposta de "finishers". És a dir, que la càmera s'apropi quan algú mor i hi hagi alguna animació especial.
+- (IDEA PER A MÉS ENDAVANT) Hi ha hagut la proposta de "finishers". És a dir, que la càmera s'apropi quan algú mor i hi hagi alguna animació especial.
 
 
 
@@ -63,5 +61,15 @@
    - Bomba que treu mini bombes
 
 
+### Desplaçament:
+
+   - Salt endavant/endarrere
+
+   - (IDEA PER A MÉS ENDAVANT) Portals, paracaigudes, jetpack, cordes (Tarzan)...
+
 
 ### Càmera
+
+   - Càmera frontal amb iclinació per tal de veure l'efecte 3D
+
+----
