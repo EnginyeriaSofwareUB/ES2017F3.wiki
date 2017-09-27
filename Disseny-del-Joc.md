@@ -1,8 +1,4 @@
-# Disseny Joc
-
 ## Elements clau
-
------
 
 - El disseny serà en 2.5D, tindrem un tall de món 3D però jugarem tot en un món 2D.
 
@@ -10,11 +6,9 @@
 
    - A més les armes poden ser literalment el que es vulgui, tant un làser com la llança sagrada són armes vàlides en aquest món.
 
-
+-----
 
 ## Mapa/Terreny
-
------
 
 - Vóxels per a tot el mapa
 
@@ -32,11 +26,9 @@
 
 - El mapa serà més gran que la pantalla, no ens hem de limitar a una càmera fixa
 
-
+-----
 
 ## Gameplay
-
------
 
 - Joc per torns alternant entre un equip i l'altre de la mateixa forma que en el Worms
 
