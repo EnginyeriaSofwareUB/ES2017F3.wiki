@@ -28,4 +28,15 @@
 * Que hi hagi elements que provoquin dany a l'usuari
 * Que hi hagi efectes climatològics que afectin al mode de joc
 
-
+## Organitzades per Epics
+* Poder moure el personatge
+* Poder atacar amb el personatge
+* Que els personatges morin
+* Tenir un sistema de torns
+* Tenir un sistema d'equips
+* Tenir un sistema de recursos
+* Tenir una varietat d'armes a l'abast
+* Tenir una càmera útil
+* Tenir un mapa
+* Tenir animacions
+* Tenir una interfície
