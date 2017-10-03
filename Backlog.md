@@ -38,5 +38,6 @@
 * Tenir una varietat d'armes a l'abast
 * Tenir una càmera útil
 * Tenir un mapa
+* Que el mapa es pugui destruir
 * Tenir animacions
 * Tenir una interfície
