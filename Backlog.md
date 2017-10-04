@@ -1,10 +1,14 @@
 ## Com a jugador vull...
-
+1. Poder iniciar una partida
+    - AC: Poder iniciar una partida
+2. Poder-me moure pel mapa per a poder jugar
+    - AC: Tenir un mapa i un personatge que es pugui moure moure de costat a costat i saltar
+3. Poder disparar
+    - AC: Poder equipar una arma i llençar un projectil
 * Escollir un bàndol
 * Controlar un equip
-* Poder-me moure pel mapa
 * Comprar armes
-* Poder disparar 
+ 
 * Poder matar a l'equip rival
 * Recol·lectar recursos
 * Veure la salut de tots els personatges
@@ -13,7 +17,7 @@
 * Poder empènyer algú a l'aigua
 * Poder canviar d'arma en qualsevol moment del meu torn
 * Saber el temps restant del torn
-* Poder manipular la càmara (zoom/lateral)
+* Poder manipular la càmera (zoom/lateral)
 * Poder modificar el volum 
 * Que les partides no es facin eternes
 
@@ -29,15 +33,15 @@
 * Que hi hagi efectes climatològics que afectin al mode de joc
 
 ## Organitzades per Epics
-* Poder moure el personatge
-* Poder atacar amb el personatge
-* Que els personatges morin
-* Tenir un sistema de torns
-* Tenir un sistema d'equips
-* Tenir un sistema de recursos
-* Tenir una varietat d'armes a l'abast
-* Tenir una càmera útil
-* Tenir un mapa
-* Que el mapa es pugui destruir
-* Tenir animacions
-* Tenir una interfície
+1. Poder moure el personatge
+2. Poder atacar amb el personatge
+3. Que els personatges morin
+4. Tenir un sistema de torns
+5. Tenir un sistema d'equips
+6. Tenir un sistema de recursos
+7. Tenir una varietat d'armes a l'abast
+9. Tenir una càmera útil
+8. Tenir un mapa
+1. Que el mapa es pugui destruir
+1. Tenir animacions
+1. Tenir una interfície
