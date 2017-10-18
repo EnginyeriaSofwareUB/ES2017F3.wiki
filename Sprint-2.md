@@ -1,33 +1,39 @@
 Nom del joc:
 
-- Feedback visual de la vida, potencia de tir (tutu)
-- Pregame: (ruben)
+- Feedback visual: vida, potencia de tir, temps de torn, etc. (tutu, 1h)
+- Pregame: (ruben 10h fer disseny, tutu 2h fer integració)
     - Que tingui per escollir personatges (colors, tribu)
     - Quants personatges
     - Quanta vida tenen
     - Quant dura el torn
     - Settings a tocar i millorar
-- Sòns de personatges i armes (ruben)
-- Animacions de personatges (oriol)
+    - Interfície de seleccionar armes
+- Sòns de personatges i armes (ruben 2h)
+- Animacions de personatges (oriol 15h, albert integració 6h)
     - Disparar
     - Morir
     - Ofegar-se
-- Que el mar no reventi en rebre un tret i sigui mortal (pere)
-- Ficar el pushback de les explosions (pere)
-- Implementar el sistema de canvi d'armes (albert integre, jo faig armes)
-    - Interfície de seleccionar armes
+    - Canviar d'arma
+    - Saminar
+    - Saltar
+- Que el mar no reventi en rebre un tret i sigui mortal (pere, 0.2h)
+- Ficar el pushback de les explosions (pere 3h)
+- Implementar el sistema de canvi d'armes (albert integra 7h, jo faig armes 7h)
     - Múltiples armes
-- Afegir un fons de núvols o altres coses en el cel (astor)
-- fer un background (oriol)
+- Afegir un fons de núvols o altres coses en el cel (astor 2h)
+- fer un background (oriol 3h)
+- Revisar el sistema de torns i els timings (rafa)
 - Millorar la càmera per als torns (rafa)
     - afegir un delay per a que pugui veure les explosions
     - Posar límits a la càmera
-- Menú pausa (ruben)
-- Retocar les físiques (albert)
+- Menú pausa (ruben 2h)
+- Retocar el spawn (tutu 1h)
+- Retocar les físiques (astor 4h)
     - Reduïr tamany dels personatges ja que han de ser com la porta d'una casa coi
     - Retocar el caminar perque funcioni
     - A vegades salta a vegades no, arreglar això
     - Que giri collons
-    - Fer el vent que alteri la trajectoria dels projectils (tutu)
-- Muerte súbita passats X torns (astor)
-- Començar a fer materials de curació en les peces fracturades (pere)
+    - Fer el vent que alteri la trajectoria dels projectils i jugadors (tutu 2h)
+- Muerte súbita passats X torns (astor 1h)
+- Començar a fer materials de curació i munició en les peces fracturades (pere 6h)
+- Implementar un "minimapa" que sigui un zoom out i quedi tot en projecció de pla (jordi 2h)
