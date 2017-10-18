@@ -1,0 +1,33 @@
+Nom del joc:
+
+- Feedback visual de la vida, potencia de tir (tutu)
+- Pregame: (ruben)
+    - Que tingui per escollir personatges (colors, tribu)
+    - Quants personatges
+    - Quanta vida tenen
+    - Quant dura el torn
+    - Settings a tocar i millorar
+- Sòns de personatges i armes (ruben)
+- Animacions de personatges (oriol)
+    - Disparar
+    - Morir
+    - Ofegar-se
+- Que el mar no reventi en rebre un tret i sigui mortal (pere)
+- Ficar el pushback de les explosions (pere)
+- Implementar el sistema de canvi d'armes (albert integre, jo faig armes)
+    - Interfície de seleccionar armes
+    - Múltiples armes
+- Afegir un fons de núvols o altres coses en el cel (astor)
+- fer un background (oriol)
+- Millorar la càmera per als torns (rafa)
+    - afegir un delay per a que pugui veure les explosions
+    - Posar límits a la càmera
+- Menú pausa (ruben)
+- Retocar les físiques (albert)
+    - Reduïr tamany dels personatges ja que han de ser com la porta d'una casa coi
+    - Retocar el caminar perque funcioni
+    - A vegades salta a vegades no, arreglar això
+    - Que giri collons
+    - Fer el vent que alteri la trajectoria dels projectils (tutu)
+- Muerte súbita passats X torns (astor)
+- Començar a fer materials de curació en les peces fracturades (pere)
