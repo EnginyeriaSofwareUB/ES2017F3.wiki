@@ -55,6 +55,9 @@
     - AC: Que al mapa hi hagi elements amb els que es pugui interactuar atacant-los i facin mal a algún personatge.
 7. Que hi hagi efectes climatològics que afectin al mode de joc
     - AC: Que durant el joc hi hagi corrent d'aire que afecta la trajectoria del projectil.
+8.  Que els menús siguin senzills i permetin canviar preferències de joc
+    - AC: Donar control a l'usuari sobre el joc
+    
 
 ## Organitzades per Epics
 1. Poder moure el personatge
