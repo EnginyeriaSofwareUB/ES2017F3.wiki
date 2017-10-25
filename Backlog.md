@@ -35,6 +35,8 @@
     - AC: Que es pugui pujar o baixar el volum al menú "d'ajustes"
 17. Que les partides no es facin eternes
     - AC: Si passats uns torns la partida encara no ha acabat, es fa mort súbita a l'estil Worms. És a dir, que tots els personatges tenen 1 de vida
+18. Que tingui efectes visuals treballats com un bon fons o diferents objectes
+    - AC: Per poder gaudir del joc en tot el seu conjunt
 
 
 ## Com a dissenyador, vull...
