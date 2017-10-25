@@ -41,7 +41,7 @@
 
 ## Com a dissenyador, vull...
 
-19. Que el joc sigui per torns
+20. Que el joc sigui per torns
     - AC: Que només pugui jugar un jugador en tot moment i es vagi passant el control de l'un a l'altre seqüencialment.
 2. Que el torn finalitzi a l'utilitzar arma o bé passat el temps
     - AC: Que quan hagi realitzat un atac o s'acabi el temps del meu torn, passi al torn de l'altre equip.
